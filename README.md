@@ -41,9 +41,9 @@
 
 - ⚡️ Fun fact: I love movies.
 
-- 📫 How to reach me: jgitaridev@gmail.com
+- 📫 How to reach me: hello@joannegitari.com
 
-- 💼 <a href="https://jogitari-portfolio.vercel.app"> View my portfolio </a>
+- 💼 <a href="https://joannegitari.com"> View my portfolio </a>
 
 ---
 
